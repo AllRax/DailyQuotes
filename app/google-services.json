@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "69876117561",
+    "project_id": "dailyquotesapp-7fcb3",
+    "storage_bucket": "dailyquotesapp-7fcb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69876117561:android:59638df7d495d2c7bddde8",
+        "android_client_info": {
+          "package_name": "com.example.dailyquotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDufMPt5pbHmSLLhx479zVrVSXRgKCkPgc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
